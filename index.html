@@ -1,11 +1,1154 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>hai</h1>
-</body>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Karsa – Platform Konser</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="bsw.css">
+  </head>
+  <body>
+
+    <input class="rd" type="radio" name="auth" id="auth-out" checked>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <symbol id="s" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="m20 20-4-4"/>
+        </symbol>
+        <symbol id="c" viewBox="0 0 24 24">
+          <path d="M3 4h2l2.5 11h10L20 8H6"/>
+          <circle cx="9" cy="19" r="1.3"/>
+          <circle cx="17" cy="19" r="1.3"/>
+        </symbol>
+        <symbol id="u" viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>
+        </symbol>
+        <symbol id="h" viewBox="0 0 24 24">
+          <path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>
+        </symbol>
+        <symbol id="d" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="16" rx="2"/>
+          <path d="M3 10h18M8 3v4M16 3v4"/>
+        </symbol>
+        <symbol id="k" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 7v5l3 2"/>
+        </symbol>
+        <symbol id="p" viewBox="0 0 24 24">
+          <path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/>
+          <circle cx="12" cy="10" r="2.5"/>
+        </symbol>
+        <symbol id="sh" viewBox="0 0 24 24">
+          <path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>
+          <path d="m8.5 12 2.5 2.5 4.5-5"/>
+        </symbol>
+        <symbol id="w" viewBox="0 0 24 24">
+          <rect x="3" y="7" width="18" height="13" rx="2"/>
+          <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>
+        </symbol>
+        <symbol id="t" viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="16" rx="2"/>
+          <path d="M7 9h10M7 13h10M7 17h5"/>
+        </symbol>
+        <symbol id="hs" viewBox="0 0 24 24">
+          <path d="M4 14v-2a8 8 0 0 1 16 0v2"/>
+          <rect x="3" y="14" width="4" height="6" rx="1.5"/>
+          <rect x="17" y="14" width="4" height="6" rx="1.5"/>
+        </symbol>
+        <symbol id="l" viewBox="0 0 24 24">
+          <rect x="5" y="11" width="14" height="10" rx="2"/>
+          <path d="M8 11V8a4 4 0 0 1 8 0v3"/>
+        </symbol>
+        <symbol id="pl" viewBox="0 0 24 24">
+          <path d="M12 5v14M5 12h14"/>
+        </symbol>
+        <symbol id="ig" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r=".6"/>
+        </symbol>
+        <symbol id="ar" viewBox="0 0 24 24">
+          <path d="M5 12h14M13 6l6 6-6 6"/>
+        </symbol>
+        <symbol id="ph" viewBox="0 0 24 24">
+          <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>
+        </symbol>
+        <symbol id="ml" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="14" rx="2"/>
+          <path d="m3 7 9 6 9-6"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <header class="nav" id="beranda">
+      <div class="wrap">
+        <a class="logo" href="#beranda">Karsa</a>
+        <nav aria-label="Menu utama">
+          <a href="#beranda">Beranda</a>
+          <a href="#konser">Event</a>
+        </nav>
+        <div class="r">
+          <a class="btn-w out-h" href="#l0">
+            <b>
+              <svg class="i" style="width:11px;height:11px"><use href="#u"/></svg>
+            </b>
+            Masuk / Daftar
+          </a>
+          <span class="in-h">
+            <a class="btn-w" href="#beranda">
+              <b>
+                <svg class="i" style="width:11px;height:11px"><use href="#u"/></svg>
+              </b>
+              Akun Saya
+            </a>
+            <label class="lo" for="auth-out">Keluar</label>
+          </span>
+        </div>
+      </div>
+    </header>
+    <main>
+
+      <section class="hero home">
+        <div class="wrap">
+          <h1>Temukan konser yang kamu tunggu</h1>
+          <p>Cari, pesan, dan nikmati pengalaman konser terbaik dengan mudah di Karsa.</p>
+          <div class="search" role="search">
+            <svg class="i"><use href="#s"/></svg>
+            <select aria-label="Cari konser, artis, atau lokasi">
+              <option id="f0" value="">Cari konser, artis, atau lokasi...</option>
+              <optgroup label="Artis">
+                <option id="f1">Sheila On 7</option>
+                <option id="f2">Pamungkas</option>
+                <option id="f3">NIKI</option>
+                <option id="f4">The 1975</option>
+              </optgroup>
+              <optgroup label="Lokasi">
+                <option id="fj">Jakarta</option>
+                <option id="ft">Tangerang</option>
+              </optgroup>
+            </select>
+            <a class="btn" href="#konser">Cari Konser</a>
+          </div>
+          <a class="btn pill" href="#kontak">
+            <svg class="i"><use href="#pl"/></svg>
+            Tambah Event
+          </a>
+        </div>
+      </section>
+
+      <div class="wrap home">
+
+        <div class="sec-h" id="konser">
+          <h2>Konser yang Akan Datang</h2>
+          <a href="#konser">
+            Lihat semua
+            <svg class="i"><use href="#ar"/></svg>
+          </a>
+        </div>
+
+        <div class="cards">
+          <a class="card c1" href="#e1">
+            <div class="poster g1">
+              Sheila On 7
+              <span class="hrt">
+                <svg class="i"><use href="#h"/></svg>
+              </span>
+            </div>
+            <div class="b">
+              <h3>
+                Sheila On 7
+                <span>Tunggu Aku di Jakarta</span>
+              </h3>
+              <div class="m">
+                <svg class="i"><use href="#d"/></svg>
+                14 Jun 2025
+              </div>
+              <div class="m">
+                <svg class="i"><use href="#p"/></svg>
+                Jakarta International Stadium
+              </div>
+              <div class="from">
+                Mulai dari
+                <b class="price">Rp150.000</b>
+              </div>
+            </div>
+          </a>
+          <a class="card c2" href="#e2">
+            <div class="poster g2">
+              <span class="hrt">
+                <svg class="i"><use href="#h"/></svg>
+              </span>
+            </div>
+            <div class="b">
+              <h3>
+                Pamungkas
+                <span>Solipsism Tour</span>
+              </h3>
+              <div class="m">
+                <svg class="i"><use href="#d"/></svg>
+                21 Jun 2025
+              </div>
+              <div class="m">
+                <svg class="i"><use href="#p"/></svg>
+                Istora Senayan, Jakarta
+              </div>
+              <div class="from">
+                Mulai dari
+                <b class="price">Rp150.000</b>
+              </div>
+            </div>
+          </a>
+          <a class="card c3" href="#e3">
+            <div class="poster g3">
+              <span class="hrt">
+                <svg class="i"><use href="#h"/></svg>
+              </span>
+            </div>
+            <div class="b">
+              <h3>
+                NIKI
+                <span>Buzz World Tour</span>
+              </h3>
+              <div class="m">
+                <svg class="i"><use href="#d"/></svg>
+                28 Jun 2025
+              </div>
+              <div class="m">
+                <svg class="i"><use href="#p"/></svg>
+                ICE BSD, Tangerang
+              </div>
+              <div class="from">
+                Mulai dari
+                <b class="price">Rp150.000</b>
+              </div>
+            </div>
+          </a>
+          <a class="card c4" href="#e4">
+            <div class="poster g4">
+              <span class="hrt">
+                <svg class="i"><use href="#h"/></svg>
+              </span>
+            </div>
+            <div class="b">
+              <h3>
+                The 1975
+                <span>At Their Very Best</span>
+              </h3>
+              <div class="m">
+                <svg class="i"><use href="#d"/></svg>
+                05 Jul 2025
+              </div>
+              <div class="m">
+                <svg class="i"><use href="#p"/></svg>
+                Beach City International Stadium
+              </div>
+              <div class="from">
+                Mulai dari
+                <b class="price">Rp150.000</b>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="perks">
+          <div class="perk">
+            <i>
+              <svg class="i"><use href="#sh"/></svg>
+            </i>
+            <div>
+              <b>Aman &amp; Terpercaya</b>
+              Transaksi 100% aman dan terjamin.
+            </div>
+          </div>
+          <div class="perk">
+            <i>
+              <svg class="i"><use href="#w"/></svg>
+            </i>
+            <div>
+              <b>Pembayaran Online</b>
+              Berbagai metode pembayaran yang mudah.
+            </div>
+          </div>
+          <div class="perk">
+            <i>
+              <svg class="i"><use href="#t"/></svg>
+            </i>
+            <div>
+              <b>Tiket Digital</b>
+              Tiket langsung ke email dan aplikasi.
+            </div>
+          </div>
+          <div class="perk">
+            <i>
+              <svg class="i"><use href="#hs"/></svg>
+            </i>
+            <div>
+              <b>Dukungan 24/7</b>
+              Tim support siap membantu kapan saja.
+            </div>
+          </div>
+        </div>
+
+        <section class="contact" id="kontak">
+          <h2>Tambah Event</h2>
+          <p class="note">Jika ingin menambahkan event Anda, hubungi contact di bawah ini.</p>
+          <div class="contacts">
+            <div class="cp">
+              <div class="cp-h">
+                <span class="av">AB</span>
+                <div>
+                  <b>Abed</b>
+                  <span class="role">Event Partnership</span>
+                </div>
+              </div>
+              <a class="line" href="tel:+6281355550101">
+                <svg class="i"><use href="#ph"/></svg>
+                0813-5555-0101
+              </a>
+              <a class="line" href="mailto:abed@karsa.id">
+                <svg class="i"><use href="#ml"/></svg>
+                abed@karsa.id
+              </a>
+              <a class="btn" href="https://wa.me/6281355550101">Hubungi via WhatsApp</a>
+            </div>
+            <div class="cp">
+              <div class="cp-h">
+                <span class="av">TE</span>
+                <div>
+                  <b>Tegar</b>
+                  <span class="role">Venue &amp; Promotor</span>
+                </div>
+              </div>
+              <a class="line" href="tel:+6281255550202">
+                <svg class="i"><use href="#ph"/></svg>
+                0812-5555-0202
+              </a>
+              <a class="line" href="mailto:tegar@karsa.id">
+                <svg class="i"><use href="#ml"/></svg>
+                tegar@karsa.id
+              </a>
+              <a class="btn" href="https://wa.me/6281255550202">Hubungi via WhatsApp</a>
+            </div>
+            <div class="cp">
+              <div class="cp-h">
+                <span class="av">VA</span>
+                <div>
+                  <b>Valen</b>
+                  <span class="role">Dukungan Penyelenggara</span>
+                </div>
+              </div>
+              <a class="line" href="tel:+6285755550303">
+                <svg class="i"><use href="#ph"/></svg>
+                0857-5555-0303
+              </a>
+              <a class="line" href="mailto:valen@karsa.id">
+                <svg class="i"><use href="#ml"/></svg>
+                valen@karsa.id
+              </a>
+              <a class="btn" href="https://wa.me/6285755550303">Hubungi via WhatsApp</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="page" id="event">
+        <div class="wrap">
+
+          <i class="mk e" id="e1"></i>
+          <i class="mk e" id="e2"></i>
+          <i class="mk e" id="e3"></i>
+          <i class="mk e" id="e4"></i>
+
+          <div class="crumb">
+            <a href="#beranda">Beranda</a>
+            /
+            <a href="#konser">Event</a>
+            /
+            <span class="dyn">
+              <span class="dx n1">Sheila On 7 - Tunggu Aku di Jakarta</span>
+              <span class="dx n2">Pamungkas - Solipsism Tour</span>
+              <span class="dx n3">NIKI - Buzz World Tour</span>
+              <span class="dx n4">The 1975 - At Their Very Best</span>
+            </span>
+          </div>
+
+          <div class="ev dx n1">
+            <div class="big g1" role="img" aria-label="Poster Sheila On 7 - Tunggu Aku di Jakarta">
+              <div class="t1">
+                Sheila
+                <br>
+                On 7
+              </div>
+              <div class="t2">Tunggu Aku di Jakarta</div>
+            </div>
+            <div>
+              <h2>
+                Sheila On 7
+                <br>
+                Tunggu Aku di Jakarta
+              </h2>
+              <div class="meta">
+                <svg class="i"><use href="#d"/></svg>
+                Sabtu, 14 Juni 2025
+              </div>
+              <div class="meta">
+                <svg class="i"><use href="#k"/></svg>
+                19:00 WIB
+              </div>
+              <div class="meta">
+                <svg class="i"><use href="#p"/></svg>
+                Jakarta International Stadium
+              </div>
+              <p>Sheila On 7 kembali mengajak kamu bernostalgia lewat lagu-lagu hits dalam konser spesial “Tunggu Aku di Jakarta”.</p>
+            </div>
+          </div>
+
+          <div class="ev dx n2">
+            <div class="big g2" role="img" aria-label="Poster Pamungkas - Solipsism Tour">
+              <div class="t1">Pamungkas</div>
+              <div class="t2">Solipsism Tour</div>
+            </div>
+            <div>
+              <h2>
+                Pamungkas
+                <br>
+                Solipsism Tour
+              </h2>
+              <div class="meta">
+                <svg class="i"><use href="#d"/></svg>
+                Sabtu, 21 Juni 2025
+              </div>
+              <div class="meta">
+                <svg class="i"><use href="#k"/></svg>
+                19:00 WIB
+              </div>
+              <div class="meta">
+                <svg class="i"><use href="#p"/></svg>
+                Istora Senayan, Jakarta
+              </div>
+              <p>Pamungkas membawakan lagu-lagu dari Solipsism Tour dalam pertunjukan intim penuh emosi di Istora Senayan.</p>
+            </div>
+          </div>
+
+          <div class="ev dx n3">
+            <div class="big g3" role="img" aria-label="Poster NIKI - Buzz World Tour">
+              <div class="t1">NIKI</div>
+              <div class="t2">Buzz World Tour</div>
+            </div>
+            <div>
+              <h2>
+                NIKI
+                <br>
+                Buzz World Tour
+              </h2>
+              <div class="meta">
+                <svg class="i"><use href="#d"/></svg>
+                Sabtu, 28 Juni 2025
+              </div>
+              <div class="meta">
+                <svg class="i"><use href="#k"/></svg>
+                19:30 WIB
+              </div>
+              <div class="meta">
+                <svg class="i"><use href="#p"/></svg>
+                ICE BSD, Tangerang
+              </div>
+              <p>NIKI menghadirkan Buzz World Tour dengan aransemen live yang segar dan panggung yang memukau.</p>
+            </div>
+          </div>
+
+          <div class="ev dx n4">
+            <div class="big g4" role="img" aria-label="Poster The 1975 - At Their Very Best">
+              <div class="t1">The 1975</div>
+              <div class="t2">At Their Very Best</div>
+            </div>
+            <div>
+              <h2>
+                The 1975
+                <br>
+                At Their Very Best
+              </h2>
+              <div class="meta">
+                <svg class="i"><use href="#d"/></svg>
+                Sabtu, 5 Juli 2025
+              </div>
+              <div class="meta">
+                <svg class="i"><use href="#k"/></svg>
+                19:00 WIB
+              </div>
+              <div class="meta">
+                <svg class="i"><use href="#p"/></svg>
+                Beach City International Stadium
+              </div>
+              <p>The 1975 hadir dengan tur At Their Very Best, membawakan lagu-lagu andalan dalam pertunjukan visual yang megah.</p>
+            </div>
+          </div>
+
+          <div class="two">
+
+            <div class="panel">
+              <h3>Pilih Tiket</h3>
+              <input class="rd" type="radio" name="t" id="t1" checked>
+              <label class="tk" for="t1">
+                <div>
+                  <b>Tribune Area 1</b>
+                  Rp550.000
+                </div>
+              </label>
+              <input class="rd" type="radio" name="t" id="t2">
+              <label class="tk" for="t2">
+                <div>
+                  <b>Tribune Area 2</b>
+                  Rp300.000
+                </div>
+              </label>
+              <input class="rd" type="radio" name="t" id="t3">
+              <label class="tk" for="t3">
+                <div>
+                  <b>Tribune Area 3</b>
+                  Rp150.000
+                </div>
+              </label>
+              <input class="rd" type="radio" name="t" id="t4">
+              <label class="tk" for="t4">
+                <div>
+                  <b>VIP</b>
+                  Rp850.000
+                </div>
+              </label>
+              <div class="qs">
+                <span>Jumlah tiket</span>
+                <div>
+                  <input class="rd" type="radio" name="q" id="q1">
+                  <label for="q1">1</label>
+                  <input class="rd" type="radio" name="q" id="q2" checked>
+                  <label for="q2">2</label>
+                  <input class="rd" type="radio" name="q" id="q3">
+                  <label for="q3">3</label>
+                  <input class="rd" type="radio" name="q" id="q4">
+                  <label for="q4">4</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel sum">
+              <h3>Ringkasan Pesanan</h3>
+              <div class="it">
+                <svg class="i"><use href="#t"/></svg>
+                <span class="dyn">
+                  <span class="dx n1">Sheila On 7 - Tunggu Aku di Jakarta</span>
+                  <span class="dx n2">Pamungkas - Solipsism Tour</span>
+                  <span class="dx n3">NIKI - Buzz World Tour</span>
+                  <span class="dx n4">The 1975 - At Their Very Best</span>
+                </span>
+              </div>
+              <div class="it">
+                <svg class="i"><use href="#k"/></svg>
+                <span class="dyn">
+                  <span class="dx n1">14 Juni 2025</span>
+                  <span class="dx n2">21 Juni 2025</span>
+                  <span class="dx n3">28 Juni 2025</span>
+                  <span class="dx n4">5 Juli 2025</span>
+                </span>
+                •
+                <span class="dyn">
+                  <span class="dx n1">19:00 WIB</span>
+                  <span class="dx n2">19:00 WIB</span>
+                  <span class="dx n3">19:30 WIB</span>
+                  <span class="dx n4">19:00 WIB</span>
+                </span>
+              </div>
+              <div class="it">
+                <svg class="i"><use href="#p"/></svg>
+                <span class="dyn">
+                  <span class="dx n1">Jakarta International Stadium</span>
+                  <span class="dx n2">Istora Senayan, Jakarta</span>
+                  <span class="dx n3">ICE BSD, Tangerang</span>
+                  <span class="dx n4">Beach City International Stadium</span>
+                </span>
+              </div>
+              <hr>
+              <div class="row">
+                <span>
+                  <span class="dyn">
+                    <span class="x tn1">Tribune Area 1</span>
+                    <span class="x tn2">Tribune Area 2</span>
+                    <span class="x tn3">Tribune Area 3</span>
+                    <span class="x tn4">VIP</span>
+                  </span>
+                  <span class="dyn">
+                    (
+                    <span class="x qn1">1 tiket</span>
+                    <span class="x qn2">2 tiket</span>
+                    <span class="x qn3">3 tiket</span>
+                    <span class="x qn4">4 tiket</span>
+                    )
+                  </span>
+                </span>
+                <span>
+                  <span class="dyn">
+                    <span class="x a11">Rp550.000</span>
+                    <span class="x a12">Rp1.100.000</span>
+                    <span class="x a13">Rp1.650.000</span>
+                    <span class="x a14">Rp2.200.000</span>
+                    <span class="x a21">Rp300.000</span>
+                    <span class="x a22">Rp600.000</span>
+                    <span class="x a23">Rp900.000</span>
+                    <span class="x a24">Rp1.200.000</span>
+                    <span class="x a31">Rp150.000</span>
+                    <span class="x a32">Rp300.000</span>
+                    <span class="x a33">Rp450.000</span>
+                    <span class="x a34">Rp600.000</span>
+                    <span class="x a41">Rp850.000</span>
+                    <span class="x a42">Rp1.700.000</span>
+                    <span class="x a43">Rp2.550.000</span>
+                    <span class="x a44">Rp3.400.000</span>
+                  </span>
+                </span>
+              </div>
+              <div class="row">
+                <span>Biaya Layanan</span>
+                <span>Rp20.000</span>
+              </div>
+              <hr>
+              <div class="total">
+                <span>Total Pembayaran</span>
+                <strong>
+                  <span class="dyn">
+                    <span class="x b11">Rp570.000</span>
+                    <span class="x b12">Rp1.120.000</span>
+                    <span class="x b13">Rp1.670.000</span>
+                    <span class="x b14">Rp2.220.000</span>
+                    <span class="x b21">Rp320.000</span>
+                    <span class="x b22">Rp620.000</span>
+                    <span class="x b23">Rp920.000</span>
+                    <span class="x b24">Rp1.220.000</span>
+                    <span class="x b31">Rp170.000</span>
+                    <span class="x b32">Rp320.000</span>
+                    <span class="x b33">Rp470.000</span>
+                    <span class="x b34">Rp620.000</span>
+                    <span class="x b41">Rp870.000</span>
+                    <span class="x b42">Rp1.720.000</span>
+                    <span class="x b43">Rp2.570.000</span>
+                    <span class="x b44">Rp3.420.000</span>
+                  </span>
+                </strong>
+              </div>
+              <a class="btn block gx blk in n1" href="#p1">Bayar Sekarang</a>
+              <a class="btn block gx blk out n1" href="#l1">Masuk untuk Membayar</a>
+              <a class="btn block gx blk in n2" href="#p2">Bayar Sekarang</a>
+              <a class="btn block gx blk out n2" href="#l2">Masuk untuk Membayar</a>
+              <a class="btn block gx blk in n3" href="#p3">Bayar Sekarang</a>
+              <a class="btn block gx blk out n3" href="#l3">Masuk untuk Membayar</a>
+              <a class="btn block gx blk in n4" href="#p4">Bayar Sekarang</a>
+              <a class="btn block gx blk out n4" href="#l4">Masuk untuk Membayar</a>
+            </div>
+          </div>
+
+          <i class="mk p" id="p1"></i>
+          <i class="mk p" id="p2"></i>
+          <i class="mk p" id="p3"></i>
+          <i class="mk p" id="p4"></i>
+
+          <div class="panel pay">
+            <h3>Pembayaran</h3>
+            <div class="crumb2">
+              <a class="dx n1" href="#e1">Detail Event</a>
+              <a class="dx n2" href="#e2">Detail Event</a>
+              <a class="dx n3" href="#e3">Detail Event</a>
+              <a class="dx n4" href="#e4">Detail Event</a>
+              <span>/ Pembayaran</span>
+            </div>
+            <div class="pgrid">
+              <div class="pm">
+                <h4>Metode Pembayaran</h4>
+                <input class="rd" type="radio" name="m" id="m1" checked>
+                <label class="pl" for="m1">
+                  <div>
+                    <b>Transfer Bank</b>
+                    Bayar melalui BCA, Mandiri, BNI, BRI, dll.
+                  </div>
+                </label>
+                <input class="rd" type="radio" name="m" id="m2">
+                <label class="pl" for="m2">
+                  <div>
+                    <b>Virtual Account</b>
+                    Gunakan kode virtual account
+                  </div>
+                </label>
+                <input class="rd" type="radio" name="m" id="m3">
+                <label class="pl" for="m3">
+                  <div>
+                    <b>E-Wallet</b>
+                    OVO, GoPay, DANA, ShopeePay
+                  </div>
+                </label>
+                <input class="rd" type="radio" name="m" id="m4">
+                <label class="pl" for="m4">
+                  <div>
+                    <b>Kartu Kredit / Debit</b>
+                    Visa, Mastercard, JCB, dll.
+                  </div>
+                </label>
+                <input class="rd" type="radio" name="m" id="m5">
+                <label class="pl" for="m5">
+                  <div>
+                    <b>QRIS</b>
+                    Bayar cepat dengan QRIS
+                  </div>
+                </label>
+              </div>
+              <div>
+                <h4>Detail Pembayaran</h4>
+                <div class="it">
+                  <svg class="i"><use href="#t"/></svg>
+                  <span class="dyn">
+                    <span class="dx n1">Sheila On 7 - Tunggu Aku di Jakarta</span>
+                    <span class="dx n2">Pamungkas - Solipsism Tour</span>
+                    <span class="dx n3">NIKI - Buzz World Tour</span>
+                    <span class="dx n4">The 1975 - At Their Very Best</span>
+                  </span>
+                </div>
+                <div class="it">
+                  <svg class="i"><use href="#k"/></svg>
+                  <span class="dyn">
+                    <span class="dx n1">14 Juni 2025</span>
+                    <span class="dx n2">21 Juni 2025</span>
+                    <span class="dx n3">28 Juni 2025</span>
+                    <span class="dx n4">5 Juli 2025</span>
+                  </span>
+                  •
+                  <span class="dyn">
+                    <span class="dx n1">19:00 WIB</span>
+                    <span class="dx n2">19:00 WIB</span>
+                    <span class="dx n3">19:30 WIB</span>
+                    <span class="dx n4">19:00 WIB</span>
+                  </span>
+                </div>
+                <div class="it">
+                  <svg class="i"><use href="#p"/></svg>
+                  <span class="dyn">
+                    <span class="dx n1">Jakarta International Stadium</span>
+                    <span class="dx n2">Istora Senayan, Jakarta</span>
+                    <span class="dx n3">ICE BSD, Tangerang</span>
+                    <span class="dx n4">Beach City International Stadium</span>
+                  </span>
+                </div>
+                <hr>
+                <div class="row">
+                  <span>
+                    <span class="dyn">
+                      <span class="x tn1">Tribune Area 1</span>
+                      <span class="x tn2">Tribune Area 2</span>
+                      <span class="x tn3">Tribune Area 3</span>
+                      <span class="x tn4">VIP</span>
+                    </span>
+                    <span class="dyn">
+                      (
+                      <span class="x qn1">1 tiket</span>
+                      <span class="x qn2">2 tiket</span>
+                      <span class="x qn3">3 tiket</span>
+                      <span class="x qn4">4 tiket</span>
+                      )
+                    </span>
+                  </span>
+                  <span>
+                    <span class="dyn">
+                      <span class="x a11">Rp550.000</span>
+                      <span class="x a12">Rp1.100.000</span>
+                      <span class="x a13">Rp1.650.000</span>
+                      <span class="x a14">Rp2.200.000</span>
+                      <span class="x a21">Rp300.000</span>
+                      <span class="x a22">Rp600.000</span>
+                      <span class="x a23">Rp900.000</span>
+                      <span class="x a24">Rp1.200.000</span>
+                      <span class="x a31">Rp150.000</span>
+                      <span class="x a32">Rp300.000</span>
+                      <span class="x a33">Rp450.000</span>
+                      <span class="x a34">Rp600.000</span>
+                      <span class="x a41">Rp850.000</span>
+                      <span class="x a42">Rp1.700.000</span>
+                      <span class="x a43">Rp2.550.000</span>
+                      <span class="x a44">Rp3.400.000</span>
+                    </span>
+                  </span>
+                </div>
+                <div class="row">
+                  <span>Biaya Layanan</span>
+                  <span>Rp20.000</span>
+                </div>
+                <hr>
+                <div class="total">
+                  <span>Total Pembayaran</span>
+                  <strong>
+                    <span class="dyn">
+                      <span class="x b11">Rp570.000</span>
+                      <span class="x b12">Rp1.120.000</span>
+                      <span class="x b13">Rp1.670.000</span>
+                      <span class="x b14">Rp2.220.000</span>
+                      <span class="x b21">Rp320.000</span>
+                      <span class="x b22">Rp620.000</span>
+                      <span class="x b23">Rp920.000</span>
+                      <span class="x b24">Rp1.220.000</span>
+                      <span class="x b31">Rp170.000</span>
+                      <span class="x b32">Rp320.000</span>
+                      <span class="x b33">Rp470.000</span>
+                      <span class="x b34">Rp620.000</span>
+                      <span class="x b41">Rp870.000</span>
+                      <span class="x b42">Rp1.720.000</span>
+                      <span class="x b43">Rp2.570.000</span>
+                      <span class="x b44">Rp3.420.000</span>
+                    </span>
+                  </strong>
+                </div>
+                <div class="mbox">
+                  <span class="mt">
+                    Dibayar dengan:
+                    <b>
+                      <span class="dyn">
+                        <span class="x mn1">Transfer Bank</span>
+                        <span class="x mn2">Virtual Account</span>
+                        <span class="x mn3">E-Wallet</span>
+                        <span class="x mn4">Kartu Kredit / Debit</span>
+                        <span class="x mn5">QRIS</span>
+                      </span>
+                    </b>
+                  </span>
+                  <div class="pd pd1">
+                    Transfer ke rekening BCA
+                    <strong>1234 5678 90</strong>
+                    a.n. PT Karsa Konser Indonesia
+                  </div>
+                  <div class="pd pd2">
+                    Nomor Virtual Account
+                    <strong>12453</strong>
+                    Masukkan nomor ini di aplikasi bank kamu
+                  </div>
+                  <div class="pd pd3">
+                    Kirim ke nomor e-wallet
+                    <strong>0812-3456-7890</strong>
+                    a.n. Karsa Konser (OVO, GoPay, DANA, ShopeePay)
+                  </div>
+                  <div class="pd pd4">
+                    Nomor rekening tujuan
+                    <strong>5560 8821 0045</strong>
+                    Bank Mandiri a.n. PT Karsa Konser Indonesia
+                  </div>
+                  <div class="pd pd5">
+                    <svg class="qr" viewBox="-2 -2 33 33" role="img" aria-label="QR code QRIS">
+                      <rect x="-2" y="-2" width="33" height="33" fill="#fff"/>
+                      <path fill="#0b2a2e" fill-rule="evenodd" d="M8 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM14 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM13 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM13 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM17 4h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM11 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM26 8h1v1h-1zM27 8h1v1h-1zM28 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM22 9h1v1h-1zM24 9h1v1h-1zM0 10h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM23 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM6 11h1v1h-1zM9 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM17 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM0 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM12 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM24 12h1v1h-1zM25 12h1v1h-1zM28 12h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM13 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM26 13h1v1h-1zM2 14h1v1h-1zM4 14h1v1h-1zM9 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM22 14h1v1h-1zM25 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM2 15h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM12 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM19 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM0 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM16 16h1v1h-1zM18 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM0 17h1v1h-1zM1 17h1v1h-1zM2 17h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM6 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM27 17h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM0 19h1v1h-1zM1 19h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM25 19h1v1h-1zM2 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM28 21h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM15 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM28 22h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM21 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM28 23h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM15 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM24 25h1v1h-1zM26 25h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM17 26h1v1h-1zM19 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM26 27h1v1h-1zM28 27h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM23 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM0 0h7v7h-7z M1 1v5h5v-5z M2 2h3v3h-3zM22 0h7v7h-7z M23 1v5h5v-5z M24 2h3v3h-3zM0 22h7v7h-7z M1 23v5h5v-5z M2 24h3v3h-3z"/>
+                    </svg>
+                    Pindai dengan aplikasi pembayaran yang mendukung QRIS
+                  </div>
+                </div>
+                <div class="secure">
+                  <svg class="i"><use href="#l"/></svg>
+                  Transaksi kamu aman dan terenkripsi
+                </div>
+                <a class="btn block dx blk n1" href="#s1">Saya Sudah Bayar</a>
+                <a class="btn block dx blk n2" href="#s2">Saya Sudah Bayar</a>
+                <a class="btn block dx blk n3" href="#s3">Saya Sudah Bayar</a>
+                <a class="btn block dx blk n4" href="#s4">Saya Sudah Bayar</a>
+              </div>
+            </div>
+            <div class="logos">
+              Metode pembayaran didukung oleh:
+              <div>
+                <span>BCA</span>
+                <span class="o">mandiri</span>
+                <span class="o">BNI</span>
+                <span class="t">BRI</span>
+                <span>OVO</span>
+                <span class="g">gopay</span>
+                <span class="g">DANA</span>
+                <span class="o">ShopeePay</span>
+                <span class="k">VISA</span>
+                <span style="color:#eb001b">●●</span>
+                <span class="t">JCB</span>
+                <span class="k">QRIS</span>
+              </div>
+            </div>
+          </div>
+
+          <i class="mk s" id="s1"></i>
+          <i class="mk s" id="s2"></i>
+          <i class="mk s" id="s3"></i>
+          <i class="mk s" id="s4"></i>
+
+          <div class="panel guard">
+            <h3>Masuk untuk melanjutkan</h3>
+            <p>Kamu perlu masuk atau daftar sebelum membayar tiket.</p>
+            <a class="btn block dx blk n1" href="#l1">Masuk / Daftar</a>
+            <a class="btn block dx blk n2" href="#l2">Masuk / Daftar</a>
+            <a class="btn block dx blk n3" href="#l3">Masuk / Daftar</a>
+            <a class="btn block dx blk n4" href="#l4">Masuk / Daftar</a>
+          </div>
+
+          <div class="panel ok">
+            <div class="okh">
+              <span class="chk">✓</span>
+              <h2>Pembayaran Berhasil</h2>
+              <p>Terima kasih! Tiket virtual kamu sudah siap. Tunjukkan saat masuk ke venue.</p>
+            </div>
+            <div class="vt">
+              <div class="vl">
+                <b class="vlogo">Karsa</b>
+                <h3>
+                  <span class="dyn">
+                    <span class="dx n1">Sheila On 7</span>
+                    <span class="dx n2">Pamungkas</span>
+                    <span class="dx n3">NIKI</span>
+                    <span class="dx n4">The 1975</span>
+                  </span>
+                </h3>
+                <span class="vs">
+                  <span class="dyn">
+                    <span class="dx n1">Tunggu Aku di Jakarta</span>
+                    <span class="dx n2">Solipsism Tour</span>
+                    <span class="dx n3">Buzz World Tour</span>
+                    <span class="dx n4">At Their Very Best</span>
+                  </span>
+                </span>
+                <dl>
+                  <div>
+                    <dt>Tanggal</dt>
+                    <dd>
+                      <span class="dyn">
+                        <span class="dx n1">14 Juni 2025</span>
+                        <span class="dx n2">21 Juni 2025</span>
+                        <span class="dx n3">28 Juni 2025</span>
+                        <span class="dx n4">5 Juli 2025</span>
+                      </span>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Waktu</dt>
+                    <dd>
+                      <span class="dyn">
+                        <span class="dx n1">19:00 WIB</span>
+                        <span class="dx n2">19:00 WIB</span>
+                        <span class="dx n3">19:30 WIB</span>
+                        <span class="dx n4">19:00 WIB</span>
+                      </span>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Lokasi</dt>
+                    <dd>
+                      <span class="dyn">
+                        <span class="dx n1">Jakarta International Stadium</span>
+                        <span class="dx n2">Istora Senayan, Jakarta</span>
+                        <span class="dx n3">ICE BSD, Tangerang</span>
+                        <span class="dx n4">Beach City International Stadium</span>
+                      </span>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Tiket</dt>
+                    <dd>
+                      <span class="dyn">
+                        <span class="x tn1">Tribune Area 1</span>
+                        <span class="x tn2">Tribune Area 2</span>
+                        <span class="x tn3">Tribune Area 3</span>
+                        <span class="x tn4">VIP</span>
+                      </span>
+                      ×
+                      <span class="dyn">
+                        <span class="x qn1">1 tiket</span>
+                        <span class="x qn2">2 tiket</span>
+                        <span class="x qn3">3 tiket</span>
+                        <span class="x qn4">4 tiket</span>
+                      </span>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Total dibayar</dt>
+                    <dd>
+                      <span class="dyn">
+                        <span class="x b11">Rp570.000</span>
+                        <span class="x b12">Rp1.120.000</span>
+                        <span class="x b13">Rp1.670.000</span>
+                        <span class="x b14">Rp2.220.000</span>
+                        <span class="x b21">Rp320.000</span>
+                        <span class="x b22">Rp620.000</span>
+                        <span class="x b23">Rp920.000</span>
+                        <span class="x b24">Rp1.220.000</span>
+                        <span class="x b31">Rp170.000</span>
+                        <span class="x b32">Rp320.000</span>
+                        <span class="x b33">Rp470.000</span>
+                        <span class="x b34">Rp620.000</span>
+                        <span class="x b41">Rp870.000</span>
+                        <span class="x b42">Rp1.720.000</span>
+                        <span class="x b43">Rp2.570.000</span>
+                        <span class="x b44">Rp3.420.000</span>
+                      </span>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Metode</dt>
+                    <dd>
+                      <span class="dyn">
+                        <span class="x mn1">Transfer Bank</span>
+                        <span class="x mn2">Virtual Account</span>
+                        <span class="x mn3">E-Wallet</span>
+                        <span class="x mn4">Kartu Kredit / Debit</span>
+                        <span class="x mn5">QRIS</span>
+                      </span>
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+              <div class="vr">
+                <div class="bar"></div>
+                <code>
+                  <span class="dyn">
+                    <span class="dx n1">KRS-0614-SO7</span>
+                    <span class="dx n2">KRS-0621-PMK</span>
+                    <span class="dx n3">KRS-0628-NKI</span>
+                    <span class="dx n4">KRS-0705-T75</span>
+                  </span>
+                </code>
+                <small>Kode booking</small>
+              </div>
+            </div>
+            <a class="btn" href="#beranda">Kembali ke Beranda</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="auth-page">
+        <div class="wrap">
+
+          <i class="mk l" id="l0"></i>
+          <i class="mk l" id="l1"></i>
+          <i class="mk l" id="l2"></i>
+          <i class="mk l" id="l3"></i>
+          <i class="mk l" id="l4"></i>
+          <div class="panel auth">
+            <h2>Masuk ke Karsa</h2>
+            <p class="actx">
+              <span class="lt n0">Masuk atau daftar untuk memesan tiket konser.</span>
+              <span class="lt n1">Masuk dulu untuk membayar tiket Sheila On 7 - Tunggu Aku di Jakarta.</span>
+              <span class="lt n2">Masuk dulu untuk membayar tiket Pamungkas - Solipsism Tour.</span>
+              <span class="lt n3">Masuk dulu untuk membayar tiket NIKI - Buzz World Tour.</span>
+              <span class="lt n4">Masuk dulu untuk membayar tiket The 1975 - At Their Very Best.</span>
+            </p>
+            <div class="auth-box">
+              <div class="tabs">
+                <input class="rd" type="radio" name="tab" id="tab-in" checked>
+                <label class="tab" for="tab-in">Masuk</label>
+                <input class="rd" type="radio" name="tab" id="tab-up">
+                <label class="tab" for="tab-up">Daftar</label>
+              </div>
+
+              <div class="af f-in">
+                <label class="fl">
+                  Email
+                  <input type="email" placeholder="nama@email.com" required>
+                </label>
+                <label class="fl">
+                  Kata sandi
+                  <input type="password" placeholder="Minimal 6 karakter" minlength="6" required>
+                </label>
+                <input class="rd" type="radio" name="auth" id="auth-in">
+                <label class="btn block" for="auth-in">Masuk</label>
+              </div>
+
+              <div class="af f-up">
+                <label class="fl">
+                  Nama lengkap
+                  <input type="text" placeholder="Nama kamu" required>
+                </label>
+                <label class="fl">
+                  Email
+                  <input type="email" placeholder="nama@email.com" required>
+                </label>
+                <label class="fl">
+                  Kata sandi
+                  <input type="password" placeholder="Minimal 6 karakter" minlength="6" required>
+                </label>
+                <input class="rd" type="radio" name="auth" id="auth-up">
+                <label class="btn block" for="auth-up">Daftar &amp; Masuk</label>
+              </div>
+            </div>
+
+            <div class="auth-done">
+              <span class="chk">✓</span>
+              <h3>Berhasil masuk</h3>
+              <p>Selamat datang di Karsa. Kamu sekarang bisa memesan dan membayar tiket.</p>
+              <a class="btn block lx blk n0" href="#konser">Lihat Konser</a>
+              <a class="btn block lx blk n1" href="#p1">Lanjutkan Pembayaran</a>
+              <a class="btn block lx blk n2" href="#p2">Lanjutkan Pembayaran</a>
+              <a class="btn block lx blk n3" href="#p3">Lanjutkan Pembayaran</a>
+              <a class="btn block lx blk n4" href="#p4">Lanjutkan Pembayaran</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="fg">
+          <div>
+            <a class="logo" href="#beranda">Karsa</a>
+            Platform terpercaya untuk menemukan dan menikmati pengalaman konser terbaik.
+            <div class="soc">
+              <svg class="i"><use href="#ig"/></svg>
+              <span>𝕏</span>
+              <span>♪</span>
+              <span>▶</span>
+            </div>
+          </div>
+          <div>
+            <h5>Navigasi</h5>
+            <ul>
+              <li>
+                <a href="#beranda">Beranda</a>
+              </li>
+              <li>
+                <a href="#konser">Event</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5>Bantuan</h5>
+            <ul>
+              <li>
+                <a href="#beranda">FAQ</a>
+              </li>
+              <li>
+                <a href="#konser">Cara Pembelian</a>
+              </li>
+              <li>
+                <a href="#beranda">Kebijakan Privasi</a>
+              </li>
+              <li>
+                <a href="#beranda">Syarat &amp; Ketentuan</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5>Perusahaan</h5>
+            <ul>
+              <li>
+                <a href="#beranda">Tentang Kami</a>
+              </li>
+              <li>
+                <a href="#beranda">Karir</a>
+              </li>
+              <li>
+                <a href="#kontak">Kontak</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="copy">© 2025 Karsa. Semua hak dilindungi.</div>
+      </div>
+    </footer>
+  </body>
 </html>
