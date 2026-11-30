@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Karsa – Platform Konser</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="karsa.css">
+    <link rel="stylesheet" href="bsw.css">
   </head>
   <body>
+
     <input class="rd" type="radio" name="auth" id="auth-out" checked>
 
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -18,8 +19,7 @@
         </symbol>
         <symbol id="c" viewBox="0 0 24 24">
           <path d="M3 4h2l2.5 11h10L20 8H6"/>
-
-<circle cx="9" cy="19" r="1.3"/>
+          <circle cx="9" cy="19" r="1.3"/>
           <circle cx="17" cy="19" r="1.3"/>
         </symbol>
         <symbol id="u" viewBox="0 0 24 24">
@@ -98,8 +98,7 @@
             Masuk / Daftar
           </a>
           <span class="in-h">
-
-<a class="btn-w" href="#beranda">
+            <a class="btn-w" href="#beranda">
               <b>
                 <svg class="i" style="width:11px;height:11px"><use href="#u"/></svg>
               </b>
@@ -152,8 +151,8 @@
 
         <div class="cards">
           <a class="card c1" href="#e1">
-            <div class="poster g1">
-              Sheila On 7
+            <div class="poster-sheila">
+              <img class="foto" src="sheila.jpg" style="object-position: 50% 55%" alt="Sheila On 7">
               <span class="hrt">
                 <svg class="i"><use href="#h"/></svg>
               </span>
@@ -178,7 +177,8 @@
             </div>
           </a>
           <a class="card c2" href="#e2">
-            <div class="poster g2">
+            <div class="poster-pamungkas">
+              <img class="foto" src="pamungkas.jpg" style="object-position: 50% 35%" alt="Pamungkas">
               <span class="hrt">
                 <svg class="i"><use href="#h"/></svg>
               </span>
@@ -203,7 +203,8 @@
             </div>
           </a>
           <a class="card c3" href="#e3">
-            <div class="poster g3">
+            <div class="poster-niki">
+              <img class="foto" src="niki.webp" style="object-position: 50% 30%" alt="NIKI">
               <span class="hrt">
                 <svg class="i"><use href="#h"/></svg>
               </span>
@@ -228,7 +229,8 @@
             </div>
           </a>
           <a class="card c4" href="#e4">
-            <div class="poster g4">
+            <div class="poster-the1975">
+              <img class="foto" src="1975.jpg" style="object-position: 50% 30%" alt="The 1975">
               <span class="hrt">
                 <svg class="i"><use href="#h"/></svg>
               </span>
@@ -369,21 +371,16 @@
             <a href="#konser">Event</a>
             /
             <span class="dyn">
-              <span class="dx n1">Sheila On 7 - Tunggu Aku di Jakarta</span>
-              <span class="dx n2">Pamungkas - Solipsism Tour</span>
-              <span class="dx n3">NIKI - Buzz World Tour</span>
-              <span class="dx n4">The 1975 - At Their Very Best</span>
+              <span class="artis sheila">Sheila On 7 - Tunggu Aku di Jakarta</span>
+              <span class="artis pamungkas">Pamungkas - Solipsism Tour</span>
+              <span class="artis niki">NIKI - Buzz World Tour</span>
+              <span class="artis the1975">The 1975 - At Their Very Best</span>
             </span>
           </div>
 
-          <div class="ev dx n1">
-            <div class="big g1" role="img" aria-label="Poster Sheila On 7 - Tunggu Aku di Jakarta">
-              <div class="t1">
-                Sheila
-                <br>
-                On 7
-              </div>
-              <div class="t2">Tunggu Aku di Jakarta</div>
+          <div class="ev artis sheila">
+            <div class="poster-besar-sheila">
+              <img class="foto" src="sheila.jpg" style="object-position: 50% 55%" alt="Poster Sheila On 7 - Tunggu Aku di Jakarta">
             </div>
             <div>
               <h2>
@@ -407,10 +404,9 @@
             </div>
           </div>
 
-          <div class="ev dx n2">
-            <div class="big g2" role="img" aria-label="Poster Pamungkas - Solipsism Tour">
-              <div class="t1">Pamungkas</div>
-              <div class="t2">Solipsism Tour</div>
+          <div class="ev artis pamungkas">
+            <div class="poster-besar-pamungkas">
+              <img class="foto" src="pamungkas.jpg" style="object-position: 50% 35%" alt="Poster Pamungkas - Solipsism Tour">
             </div>
             <div>
               <h2>
@@ -434,10 +430,9 @@
             </div>
           </div>
 
-          <div class="ev dx n3">
-            <div class="big g3" role="img" aria-label="Poster NIKI - Buzz World Tour">
-              <div class="t1">NIKI</div>
-              <div class="t2">Buzz World Tour</div>
+          <div class="ev artis niki">
+            <div class="poster-besar-niki">
+              <img class="foto" src="niki.webp" style="object-position: 50% 30%" alt="Poster NIKI - Buzz World Tour">
             </div>
             <div>
               <h2>
@@ -461,10 +456,9 @@
             </div>
           </div>
 
-          <div class="ev dx n4">
-            <div class="big g4" role="img" aria-label="Poster The 1975 - At Their Very Best">
-              <div class="t1">The 1975</div>
-              <div class="t2">At Their Very Best</div>
+          <div class="ev artis the1975">
+            <div class="poster-besar-the1975">
+              <img class="foto" src="the_1975.jpg" style="object-position: 50% 30%" alt="Poster The 1975 - At Their Very Best">
             </div>
             <div>
               <h2>
@@ -540,35 +534,35 @@
               <div class="it">
                 <svg class="i"><use href="#t"/></svg>
                 <span class="dyn">
-                  <span class="dx n1">Sheila On 7 - Tunggu Aku di Jakarta</span>
-                  <span class="dx n2">Pamungkas - Solipsism Tour</span>
-                  <span class="dx n3">NIKI - Buzz World Tour</span>
-                  <span class="dx n4">The 1975 - At Their Very Best</span>
+                  <span class="artis sheila">Sheila On 7 - Tunggu Aku di Jakarta</span>
+                  <span class="artis pamungkas">Pamungkas - Solipsism Tour</span>
+                  <span class="artis niki">NIKI - Buzz World Tour</span>
+                  <span class="artis the1975">The 1975 - At Their Very Best</span>
                 </span>
               </div>
               <div class="it">
                 <svg class="i"><use href="#k"/></svg>
                 <span class="dyn">
-                  <span class="dx n1">14 Juni 2025</span>
-                  <span class="dx n2">21 Juni 2025</span>
-                  <span class="dx n3">28 Juni 2025</span>
-                  <span class="dx n4">5 Juli 2025</span>
+                  <span class="artis sheila">14 Juni 2025</span>
+                  <span class="artis pamungkas">21 Juni 2025</span>
+                  <span class="artis niki">28 Juni 2025</span>
+                  <span class="artis the1975">5 Juli 2025</span>
                 </span>
                 •
                 <span class="dyn">
-                  <span class="dx n1">19:00 WIB</span>
-                  <span class="dx n2">19:00 WIB</span>
-                  <span class="dx n3">19:30 WIB</span>
-                  <span class="dx n4">19:00 WIB</span>
+                  <span class="artis sheila">19:00 WIB</span>
+                  <span class="artis pamungkas">19:00 WIB</span>
+                  <span class="artis niki">19:30 WIB</span>
+                  <span class="artis the1975">19:00 WIB</span>
                 </span>
               </div>
               <div class="it">
                 <svg class="i"><use href="#p"/></svg>
                 <span class="dyn">
-                  <span class="dx n1">Jakarta International Stadium</span>
-                  <span class="dx n2">Istora Senayan, Jakarta</span>
-                  <span class="dx n3">ICE BSD, Tangerang</span>
-                  <span class="dx n4">Beach City International Stadium</span>
+                  <span class="artis sheila">Jakarta International Stadium</span>
+                  <span class="artis pamungkas">Istora Senayan, Jakarta</span>
+                  <span class="artis niki">ICE BSD, Tangerang</span>
+                  <span class="artis the1975">Beach City International Stadium</span>
                 </span>
               </div>
               <hr>
@@ -638,14 +632,14 @@
                   </span>
                 </strong>
               </div>
-              <a class="btn block gx blk in n1" href="#p1">Bayar Sekarang</a>
-              <a class="btn block gx blk out n1" href="#l1">Masuk untuk Membayar</a>
-              <a class="btn block gx blk in n2" href="#p2">Bayar Sekarang</a>
-              <a class="btn block gx blk out n2" href="#l2">Masuk untuk Membayar</a>
-              <a class="btn block gx blk in n3" href="#p3">Bayar Sekarang</a>
-              <a class="btn block gx blk out n3" href="#l3">Masuk untuk Membayar</a>
-              <a class="btn block gx blk in n4" href="#p4">Bayar Sekarang</a>
-              <a class="btn block gx blk out n4" href="#l4">Masuk untuk Membayar</a>
+              <a class="btn block gx blk in sheila" href="#p1">Bayar Sekarang</a>
+              <a class="btn block gx blk out sheila" href="#l1">Masuk untuk Membayar</a>
+              <a class="btn block gx blk in pamungkas" href="#p2">Bayar Sekarang</a>
+              <a class="btn block gx blk out pamungkas" href="#l2">Masuk untuk Membayar</a>
+              <a class="btn block gx blk in niki" href="#p3">Bayar Sekarang</a>
+              <a class="btn block gx blk out niki" href="#l3">Masuk untuk Membayar</a>
+              <a class="btn block gx blk in the1975" href="#p4">Bayar Sekarang</a>
+              <a class="btn block gx blk out the1975" href="#l4">Masuk untuk Membayar</a>
             </div>
           </div>
 
@@ -657,10 +651,10 @@
           <div class="panel pay">
             <h3>Pembayaran</h3>
             <div class="crumb2">
-              <a class="dx n1" href="#e1">Detail Event</a>
-              <a class="dx n2" href="#e2">Detail Event</a>
-              <a class="dx n3" href="#e3">Detail Event</a>
-              <a class="dx n4" href="#e4">Detail Event</a>
+              <a class="artis sheila" href="#e1">Detail Event</a>
+              <a class="artis pamungkas" href="#e2">Detail Event</a>
+              <a class="artis niki" href="#e3">Detail Event</a>
+              <a class="artis the1975" href="#e4">Detail Event</a>
               <span>/ Pembayaran</span>
             </div>
             <div class="pgrid">
@@ -707,35 +701,35 @@
                 <div class="it">
                   <svg class="i"><use href="#t"/></svg>
                   <span class="dyn">
-                    <span class="dx n1">Sheila On 7 - Tunggu Aku di Jakarta</span>
-                    <span class="dx n2">Pamungkas - Solipsism Tour</span>
-                    <span class="dx n3">NIKI - Buzz World Tour</span>
-                    <span class="dx n4">The 1975 - At Their Very Best</span>
+                    <span class="artis sheila">Sheila On 7 - Tunggu Aku di Jakarta</span>
+                    <span class="artis pamungkas">Pamungkas - Solipsism Tour</span>
+                    <span class="artis niki">NIKI - Buzz World Tour</span>
+                    <span class="artis the1975">The 1975 - At Their Very Best</span>
                   </span>
                 </div>
                 <div class="it">
                   <svg class="i"><use href="#k"/></svg>
                   <span class="dyn">
-                    <span class="dx n1">14 Juni 2025</span>
-                    <span class="dx n2">21 Juni 2025</span>
-                    <span class="dx n3">28 Juni 2025</span>
-                    <span class="dx n4">5 Juli 2025</span>
+                    <span class="artis sheila">14 Juni 2025</span>
+                    <span class="artis pamungkas">21 Juni 2025</span>
+                    <span class="artis niki">28 Juni 2025</span>
+                    <span class="artis the1975">5 Juli 2025</span>
                   </span>
                   •
                   <span class="dyn">
-                    <span class="dx n1">19:00 WIB</span>
-                    <span class="dx n2">19:00 WIB</span>
-                    <span class="dx n3">19:30 WIB</span>
-                    <span class="dx n4">19:00 WIB</span>
+                    <span class="artis sheila">19:00 WIB</span>
+                    <span class="artis pamungkas">19:00 WIB</span>
+                    <span class="artis niki">19:30 WIB</span>
+                    <span class="artis the1975">19:00 WIB</span>
                   </span>
                 </div>
                 <div class="it">
                   <svg class="i"><use href="#p"/></svg>
                   <span class="dyn">
-                    <span class="dx n1">Jakarta International Stadium</span>
-                    <span class="dx n2">Istora Senayan, Jakarta</span>
-                    <span class="dx n3">ICE BSD, Tangerang</span>
-                    <span class="dx n4">Beach City International Stadium</span>
+                    <span class="artis sheila">Jakarta International Stadium</span>
+                    <span class="artis pamungkas">Istora Senayan, Jakarta</span>
+                    <span class="artis niki">ICE BSD, Tangerang</span>
+                    <span class="artis the1975">Beach City International Stadium</span>
                   </span>
                 </div>
                 <hr>
@@ -850,10 +844,10 @@
                   <svg class="i"><use href="#l"/></svg>
                   Transaksi kamu aman dan terenkripsi
                 </div>
-                <a class="btn block dx blk n1" href="#s1">Saya Sudah Bayar</a>
-                <a class="btn block dx blk n2" href="#s2">Saya Sudah Bayar</a>
-                <a class="btn block dx blk n3" href="#s3">Saya Sudah Bayar</a>
-                <a class="btn block dx blk n4" href="#s4">Saya Sudah Bayar</a>
+                <a class="btn block artis blk sheila" href="#s1">Saya Sudah Bayar</a>
+                <a class="btn block artis blk pamungkas" href="#s2">Saya Sudah Bayar</a>
+                <a class="btn block artis blk niki" href="#s3">Saya Sudah Bayar</a>
+                <a class="btn block artis blk the1975" href="#s4">Saya Sudah Bayar</a>
               </div>
             </div>
             <div class="logos">
@@ -883,10 +877,10 @@
           <div class="panel guard">
             <h3>Masuk untuk melanjutkan</h3>
             <p>Kamu perlu masuk atau daftar sebelum membayar tiket.</p>
-            <a class="btn block dx blk n1" href="#l1">Masuk / Daftar</a>
-            <a class="btn block dx blk n2" href="#l2">Masuk / Daftar</a>
-            <a class="btn block dx blk n3" href="#l3">Masuk / Daftar</a>
-            <a class="btn block dx blk n4" href="#l4">Masuk / Daftar</a>
+            <a class="btn block artis blk sheila" href="#l1">Masuk / Daftar</a>
+            <a class="btn block artis blk pamungkas" href="#l2">Masuk / Daftar</a>
+            <a class="btn block artis blk niki" href="#l3">Masuk / Daftar</a>
+            <a class="btn block artis blk the1975" href="#l4">Masuk / Daftar</a>
           </div>
 
           <div class="panel ok">
@@ -900,18 +894,18 @@
                 <b class="vlogo">Karsa</b>
                 <h3>
                   <span class="dyn">
-                    <span class="dx n1">Sheila On 7</span>
-                    <span class="dx n2">Pamungkas</span>
-                    <span class="dx n3">NIKI</span>
-                    <span class="dx n4">The 1975</span>
+                    <span class="artis sheila">Sheila On 7</span>
+                    <span class="artis pamungkas">Pamungkas</span>
+                    <span class="artis niki">NIKI</span>
+                    <span class="artis the1975">The 1975</span>
                   </span>
                 </h3>
                 <span class="vs">
                   <span class="dyn">
-                    <span class="dx n1">Tunggu Aku di Jakarta</span>
-                    <span class="dx n2">Solipsism Tour</span>
-                    <span class="dx n3">Buzz World Tour</span>
-                    <span class="dx n4">At Their Very Best</span>
+                    <span class="artis sheila">Tunggu Aku di Jakarta</span>
+                    <span class="artis pamungkas">Solipsism Tour</span>
+                    <span class="artis niki">Buzz World Tour</span>
+                    <span class="artis the1975">At Their Very Best</span>
                   </span>
                 </span>
                 <dl>
@@ -919,10 +913,10 @@
                     <dt>Tanggal</dt>
                     <dd>
                       <span class="dyn">
-                        <span class="dx n1">14 Juni 2025</span>
-                        <span class="dx n2">21 Juni 2025</span>
-                        <span class="dx n3">28 Juni 2025</span>
-                        <span class="dx n4">5 Juli 2025</span>
+                        <span class="artis sheila">14 Juni 2025</span>
+                        <span class="artis pamungkas">21 Juni 2025</span>
+                        <span class="artis niki">28 Juni 2025</span>
+                        <span class="artis the1975">5 Juli 2025</span>
                       </span>
                     </dd>
                   </div>
@@ -930,10 +924,10 @@
                     <dt>Waktu</dt>
                     <dd>
                       <span class="dyn">
-                        <span class="dx n1">19:00 WIB</span>
-                        <span class="dx n2">19:00 WIB</span>
-                        <span class="dx n3">19:30 WIB</span>
-                        <span class="dx n4">19:00 WIB</span>
+                        <span class="artis sheila">19:00 WIB</span>
+                        <span class="artis pamungkas">19:00 WIB</span>
+                        <span class="artis niki">19:30 WIB</span>
+                        <span class="artis the1975">19:00 WIB</span>
                       </span>
                     </dd>
                   </div>
@@ -941,10 +935,10 @@
                     <dt>Lokasi</dt>
                     <dd>
                       <span class="dyn">
-                        <span class="dx n1">Jakarta International Stadium</span>
-                        <span class="dx n2">Istora Senayan, Jakarta</span>
-                        <span class="dx n3">ICE BSD, Tangerang</span>
-                        <span class="dx n4">Beach City International Stadium</span>
+                        <span class="artis sheila">Jakarta International Stadium</span>
+                        <span class="artis pamungkas">Istora Senayan, Jakarta</span>
+                        <span class="artis niki">ICE BSD, Tangerang</span>
+                        <span class="artis the1975">Beach City International Stadium</span>
                       </span>
                     </dd>
                   </div>
@@ -998,7 +992,7 @@
                         <span class="x mn3">E-Wallet</span>
                         <span class="x mn4">Kartu Kredit / Debit</span>
                         <span class="x mn5">QRIS</span>
-                                              </span>
+                      </span>
                     </dd>
                   </div>
                 </dl>
@@ -1007,10 +1001,10 @@
                 <div class="bar"></div>
                 <code>
                   <span class="dyn">
-                    <span class="dx n1">KRS-0614-SO7</span>
-                    <span class="dx n2">KRS-0621-PMK</span>
-                    <span class="dx n3">KRS-0628-NKI</span>
-                    <span class="dx n4">KRS-0705-T75</span>
+                    <span class="artis sheila">KRS-0614-SO7</span>
+                    <span class="artis pamungkas">KRS-0621-PMK</span>
+                    <span class="artis niki">KRS-0628-NKI</span>
+                    <span class="artis the1975">KRS-0705-T75</span>
                   </span>
                 </code>
                 <small>Kode booking</small>
@@ -1032,11 +1026,11 @@
           <div class="panel auth">
             <h2>Masuk ke Karsa</h2>
             <p class="actx">
-              <span class="lt n0">Masuk atau daftar untuk memesan tiket konser.</span>
-              <span class="lt n1">Masuk dulu untuk membayar tiket Sheila On 7 - Tunggu Aku di Jakarta.</span>
-              <span class="lt n2">Masuk dulu untuk membayar tiket Pamungkas - Solipsism Tour.</span>
-              <span class="lt n3">Masuk dulu untuk membayar tiket NIKI - Buzz World Tour.</span>
-              <span class="lt n4">Masuk dulu untuk membayar tiket The 1975 - At Their Very Best.</span>
+              <span class="lt umum">Masuk atau daftar untuk memesan tiket konser.</span>
+              <span class="lt sheila">Masuk dulu untuk membayar tiket Sheila On 7 - Tunggu Aku di Jakarta.</span>
+              <span class="lt pamungkas">Masuk dulu untuk membayar tiket Pamungkas - Solipsism Tour.</span>
+              <span class="lt niki">Masuk dulu untuk membayar tiket NIKI - Buzz World Tour.</span>
+              <span class="lt the1975">Masuk dulu untuk membayar tiket The 1975 - At Their Very Best.</span>
             </p>
             <div class="auth-box">
               <div class="tabs">
@@ -1081,11 +1075,11 @@
               <span class="chk">✓</span>
               <h3>Berhasil masuk</h3>
               <p>Selamat datang di Karsa. Kamu sekarang bisa memesan dan membayar tiket.</p>
-              <a class="btn block lx blk n0" href="#konser">Lihat Konser</a>
-              <a class="btn block lx blk n1" href="#p1">Lanjutkan Pembayaran</a>
-              <a class="btn block lx blk n2" href="#p2">Lanjutkan Pembayaran</a>
-              <a class="btn block lx blk n3" href="#p3">Lanjutkan Pembayaran</a>
-              <a class="btn block lx blk n4" href="#p4">Lanjutkan Pembayaran</a>
+              <a class="btn block lx blk umum" href="#konser">Lihat Konser</a>
+              <a class="btn block lx blk sheila" href="#p1">Lanjutkan Pembayaran</a>
+              <a class="btn block lx blk pamungkas" href="#p2">Lanjutkan Pembayaran</a>
+              <a class="btn block lx blk niki" href="#p3">Lanjutkan Pembayaran</a>
+              <a class="btn block lx blk the1975" href="#p4">Lanjutkan Pembayaran</a>
             </div>
           </div>
         </div>
@@ -1098,7 +1092,7 @@
           <div>
             <a class="logo" href="#beranda">Karsa</a>
             Platform terpercaya untuk menemukan dan menikmati pengalaman konser terbaik.
-                        <div class="soc">
+            <div class="soc">
               <svg class="i"><use href="#ig"/></svg>
               <span>𝕏</span>
               <span>♪</span>
@@ -1153,5 +1147,3 @@
     </footer>
   </body>
 </html>
-
-
