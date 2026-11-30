@@ -261,7 +261,10 @@ body:has(#auth-out:not(:checked)) .out-h {
   flex-direction: column;
 }
 
-.poster {
+.poster-sheila,
+.poster-pamungkas,
+.poster-niki,
+.poster-the1975 {
   height: 106px;
   position: relative;
   display: flex;
@@ -272,7 +275,10 @@ body:has(#auth-out:not(:checked)) .out-h {
   font-size: 20px;
   line-height: 1;
 }
-.poster .hrt {
+.poster-sheila .hrt,
+.poster-pamungkas .hrt,
+.poster-niki .hrt,
+.poster-the1975 .hrt {
   position: absolute;
   top: 8px;
   right: 8px;
@@ -285,17 +291,21 @@ body:has(#auth-out:not(:checked)) .out-h {
   font-size: 15px;
 }
 
-.g1 {
+.poster-sheila,
+.poster-besar-sheila {
   background: radial-gradient(circle at 70% 70%,#a8321c,transparent 50%),linear-gradient(135deg,#1c1c22,#3a2a28);
   color: #ff8a3d;
 }
-.g2 {
+.poster-pamungkas,
+.poster-besar-pamungkas {
   background: radial-gradient(circle at 50% 30%,#8a8a92,transparent 55%),linear-gradient(#2a2a30,#0e0e12);
 }
-.g3 {
+.poster-niki,
+.poster-besar-niki {
   background: radial-gradient(circle at 50% 40%,#c79adf,transparent 55%),linear-gradient(#7a4fa0,#2a1840);
 }
-.g4 {
+.poster-the1975,
+.poster-besar-the1975 {
   background: radial-gradient(circle at 50% 30%,#8c7a66,transparent 55%),linear-gradient(#3d352e,#12100e);
 }
 
@@ -455,7 +465,10 @@ body:has(#auth-out:not(:checked)) .out-h {
   align-items: start;
   margin-bottom: 24px;
 }
-.ev .big {
+.ev .poster-besar-sheila,
+.ev .poster-besar-pamungkas,
+.ev .poster-besar-niki,
+.ev .poster-besar-the1975 {
   height: 240px;
   border-radius: 14px;
   position: relative;
@@ -465,26 +478,6 @@ body:has(#auth-out:not(:checked)) .out-h {
   padding: 24px;
   gap: 20px;
   box-shadow: 0 12px 30px rgba(0,0,0,.4);
-}
-.big .t1 {
-  font-size: 40px;
-  font-weight: 700;
-  line-height: .9;
-  color: #ff8a3d;
-  letter-spacing: -1px;
-}
-.big .t2 {
-  font-style: italic;
-  font-size: 24px;
-  line-height: 1;
-  font-family: Georgia,serif;
-  margin-left: auto;
-}
-
-.big.g2 .t1,
-.big.g3 .t1,
-.big.g4 .t1 {
-  color: #fff;
 }
 .ev h2 {
   font-size: 15px;
@@ -959,16 +952,16 @@ body:has(#auth-out:not(:checked)) .auth-done {
   display: block;
 }
 
-body:has(#l0:target) .lt.n0 { display: inline; }
-body:has(#l0:target) a.lx.blk.n0 { display: flex; }
-body:has(#l1:target) .lt.n1 { display: inline; }
-body:has(#l1:target) a.lx.blk.n1 { display: flex; }
-body:has(#l2:target) .lt.n2 { display: inline; }
-body:has(#l2:target) a.lx.blk.n2 { display: flex; }
-body:has(#l3:target) .lt.n3 { display: inline; }
-body:has(#l3:target) a.lx.blk.n3 { display: flex; }
-body:has(#l4:target) .lt.n4 { display: inline; }
-body:has(#l4:target) a.lx.blk.n4 { display: flex; }
+body:has(#l0:target) .lt.umum { display: inline; }
+body:has(#l0:target) a.lx.blk.umum { display: flex; }
+body:has(#l1:target) .lt.sheila { display: inline; }
+body:has(#l1:target) a.lx.blk.sheila { display: flex; }
+body:has(#l2:target) .lt.pamungkas { display: inline; }
+body:has(#l2:target) a.lx.blk.pamungkas { display: flex; }
+body:has(#l3:target) .lt.niki { display: inline; }
+body:has(#l3:target) a.lx.blk.niki { display: flex; }
+body:has(#l4:target) .lt.the1975 { display: inline; }
+body:has(#l4:target) a.lx.blk.the1975 { display: flex; }
 
 footer {
   background: var(--dark);
@@ -1027,10 +1020,10 @@ footer a:hover {
 .page .ev {
   display: none;
 }
-.dx,
+.artis,
 .x,
 .pd,
-.dx.blk {
+.artis.blk {
   display: none;
 }
 
@@ -1058,13 +1051,13 @@ body:has(.mk.s:target) .page .ok {
   display: block;
 }
 
-body:has(#e1:target,#p1:target,#s1:target) .dx.n1 {
+body:has(#e1:target,#p1:target,#s1:target) .artis.sheila {
   display: inline;
 }
-body:has(#e1:target,#p1:target) .page .ev.dx.n1 {
+body:has(#e1:target,#p1:target) .page .ev.artis.sheila {
   display: grid;
 }
-body:has(#e1:target,#p1:target,#s1:target) a.blk.dx.n1 {
+body:has(#e1:target,#p1:target,#s1:target) a.blk.artis.sheila {
   display: flex;
 }
 
@@ -1078,13 +1071,13 @@ body:has(#e1:target,#p1:target,#s1:target) a.blk.dx.n1 {
 .page:has(#t1:checked):has(#q3:checked) :is(.a13,.b13) { display: inline; }
 .page:has(#t1:checked):has(#q4:checked) :is(.a14,.b14) { display: inline; }
 
-body:has(#e2:target,#p2:target,#s2:target) .dx.n2 {
+body:has(#e2:target,#p2:target,#s2:target) .artis.pamungkas {
   display: inline;
 }
-body:has(#e2:target,#p2:target) .page .ev.dx.n2 {
+body:has(#e2:target,#p2:target) .page .ev.artis.pamungkas {
   display: grid;
 }
-body:has(#e2:target,#p2:target,#s2:target) a.blk.dx.n2 {
+body:has(#e2:target,#p2:target,#s2:target) a.blk.artis.pamungkas {
   display: flex;
 }
 .page:has(#t2:checked) .tn2,
@@ -1097,13 +1090,13 @@ body:has(#e2:target,#p2:target,#s2:target) a.blk.dx.n2 {
 .page:has(#t2:checked):has(#q3:checked) :is(.a23,.b23) { display: inline; }
 .page:has(#t2:checked):has(#q4:checked) :is(.a24,.b24) { display: inline; }
 
-body:has(#e3:target,#p3:target,#s3:target) .dx.n3 {
+body:has(#e3:target,#p3:target,#s3:target) .artis.niki {
   display: inline;
 }
-body:has(#e3:target,#p3:target) .page .ev.dx.n3 {
+body:has(#e3:target,#p3:target) .page .ev.artis.niki {
   display: grid;
 }
-body:has(#e3:target,#p3:target,#s3:target) a.blk.dx.n3 {
+body:has(#e3:target,#p3:target,#s3:target) a.blk.artis.niki {
   display: flex;
 }
 .page:has(#t3:checked) .tn3,
@@ -1116,13 +1109,13 @@ body:has(#e3:target,#p3:target,#s3:target) a.blk.dx.n3 {
 .page:has(#t3:checked):has(#q3:checked) :is(.a33,.b33) { display: inline; }
 .page:has(#t3:checked):has(#q4:checked) :is(.a34,.b34) { display: inline; }
 
-body:has(#e4:target,#p4:target,#s4:target) .dx.n4 {
+body:has(#e4:target,#p4:target,#s4:target) .artis.the1975 {
   display: inline;
 }
-body:has(#e4:target,#p4:target) .page .ev.dx.n4 {
+body:has(#e4:target,#p4:target) .page .ev.artis.the1975 {
   display: grid;
 }
-body:has(#e4:target,#p4:target,#s4:target) a.blk.dx.n4 {
+body:has(#e4:target,#p4:target,#s4:target) a.blk.artis.the1975 {
   display: flex;
 }
 .page:has(#t4:checked) .tn4,
@@ -1180,14 +1173,14 @@ body:has(#auth-out:checked):has(.mk.s:target) .page .ok {
 body:has(#auth-out:checked):has(.mk.p:target, .mk.s:target) .page .guard {
   display: block;
 }
-body:has(#auth-out:not(:checked)):has(#e1:target, #p1:target) a.gx.in.n1 { display: flex; }
-body:has(#auth-out:checked):has(#e1:target, #p1:target) a.gx.out.n1 { display: flex; }
-body:has(#auth-out:not(:checked)):has(#e2:target, #p2:target) a.gx.in.n2 { display: flex; }
-body:has(#auth-out:checked):has(#e2:target, #p2:target) a.gx.out.n2 { display: flex; }
-body:has(#auth-out:not(:checked)):has(#e3:target, #p3:target) a.gx.in.n3 { display: flex; }
-body:has(#auth-out:checked):has(#e3:target, #p3:target) a.gx.out.n3 { display: flex; }
-body:has(#auth-out:not(:checked)):has(#e4:target, #p4:target) a.gx.in.n4 { display: flex; }
-body:has(#auth-out:checked):has(#e4:target, #p4:target) a.gx.out.n4 { display: flex; }
+body:has(#auth-out:not(:checked)):has(#e1:target, #p1:target) a.gx.in.sheila { display: flex; }
+body:has(#auth-out:checked):has(#e1:target, #p1:target) a.gx.out.sheila { display: flex; }
+body:has(#auth-out:not(:checked)):has(#e2:target, #p2:target) a.gx.in.pamungkas { display: flex; }
+body:has(#auth-out:checked):has(#e2:target, #p2:target) a.gx.out.pamungkas { display: flex; }
+body:has(#auth-out:not(:checked)):has(#e3:target, #p3:target) a.gx.in.niki { display: flex; }
+body:has(#auth-out:checked):has(#e3:target, #p3:target) a.gx.out.niki { display: flex; }
+body:has(#auth-out:not(:checked)):has(#e4:target, #p4:target) a.gx.in.the1975 { display: flex; }
+body:has(#auth-out:checked):has(#e4:target, #p4:target) a.gx.out.the1975 { display: flex; }
 
 @media (max-width:900px) {
   .cards,
@@ -1228,4 +1221,20 @@ body:has(#auth-out:checked):has(#e4:target, #p4:target) a.gx.out.n4 { display: f
   .nav nav {
     display: none;
   }
+}
+
+
+/* Foto poster */
+.foto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.poster-sheila .hrt,
+.poster-pamungkas .hrt,
+.poster-niki .hrt,
+.poster-the1975 .hrt {
+  z-index: 1;
 }
