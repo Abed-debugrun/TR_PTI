@@ -1,4 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Karsa – Platform Konser</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="karsa.css">
+  </head>
+  <body>
+    <input class="rd" type="radio" name="auth" id="auth-out" checked>
 
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <symbol id="s" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="m20 20-4-4"/>
+        </symbol>
+        <symbol id="c" viewBox="0 0 24 24">
+          <path d="M3 4h2l2.5 11h10L20 8H6"/>
+          <circle cx="9" cy="19" r="1.3"/>
+          <circle cx="17" cy="19" r="1.3"/>
+        </symbol>
+        <symbol id="u" viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>
+        </symbol>
+        <symbol id="h" viewBox="0 0 24 24">
+          <path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>
+        </symbol>
+        <symbol id="d" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="16" rx="2"/>
+          <path d="M3 10h18M8 3v4M16 3v4"/>
+        </symbol>
+        <symbol id="k" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 7v5l3 2"/>
+        </symbol>
+        <symbol id="p" viewBox="0 0 24 24">
+          <path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/>
+          <circle cx="12" cy="10" r="2.5"/>
+        </symbol>
+        <symbol id="sh" viewBox="0 0 24 24">
+          <path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>
+          <path d="m8.5 12 2.5 2.5 4.5-5"/>
+        </symbol>
+        <symbol id="w" viewBox="0 0 24 24">
+          <rect x="3" y="7" width="18" height="13" rx="2"/>
+          <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>
+        </symbol>
+        <symbol id="t" viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="16" rx="2"/>
+          <path d="M7 9h10M7 13h10M7 17h5"/>
+        </symbol>
+        <symbol id="hs" viewBox="0 0 24 24">
+          <path d="M4 14v-2a8 8 0 0 1 16 0v2"/>
+          <rect x="3" y="14" width="4" height="6" rx="1.5"/>
+          <rect x="17" y="14" width="4" height="6" rx="1.5"/>
+        </symbol>
+        <symbol id="l" viewBox="0 0 24 24">
+          <rect x="5" y="11" width="14" height="10" rx="2"/>
+          <path d="M8 11V8a4 4 0 0 1 8 0v3"/>
+        </symbol>
+        <symbol id="pl" viewBox="0 0 24 24">
+          <path d="M12 5v14M5 12h14"/>
+        </symbol>
+        <symbol id="ig" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r=".6"/>
+        </symbol>
+        <symbol id="ar" viewBox="0 0 24 24">
+          <path d="M5 12h14M13 6l6 6-6 6"/>
+        </symbol>
+        <symbol id="ph" viewBox="0 0 24 24">
+          <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>
+        </symbol>
+        <symbol id="ml" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="14" rx="2"/>
+          <path d="m3 7 9 6 9-6"/>
+        </symbol>
+      </defs>
+    </svg>
+    <header class="nav" id="beranda">
+      <div class="wrap">
+        <a class="logo" href="#beranda">Karsa</a>
+        <nav aria-label="Menu utama">
+          <a href="#beranda">Beranda</a>
+          <a href="#konser">Event</a>
+        </nav>
+        <div class="r">
+          <a class="btn-w out-h" href="#l0">
+            <b>
+              <svg class="i" style="width:11px;height:11px"><use href="#u"/></svg>
+            </b>
+            Masuk / Daftar
+          </a>
+          <span class="in-h">
+
+<a class="btn-w" href="#beranda">
+              <b>
+                <svg class="i" style="width:11px;height:11px"><use href="#u"/></svg>
+              </b>
+              Akun Saya
+            </a>
+            <label class="lo" for="auth-out">Keluar</label>
+          </span>
+        </div>
+      </div>
+    </header>
+    <main>
+
+      <section class="hero home">
+        <div class="wrap">
+          <h1>Temukan konser yang kamu tunggu</h1>
+          <p>Cari, pesan, dan nikmati pengalaman konser terbaik dengan mudah di Karsa.</p>
+          <div class="search" role="search">
+            <svg class="i"><use href="#s"/></svg>
+            <select aria-label="Cari konser, artis, atau lokasi">
+              <option id="f0" value="">Cari konser, artis, atau lokasi...</option>
+              <optgroup label="Artis">
+                <option id="f1">Sheila On 7</option>
+                <option id="f2">Pamungkas</option>
+                <option id="f3">NIKI</option>
+                <option id="f4">The 1975</option>
+              </optgroup>
+              <optgroup label="Lokasi">
+                <option id="fj">Jakarta</option>
+                <option id="ft">Tangerang</option>
+              </optgroup>
+            </select>
+            <a class="btn" href="#konser">Cari Konser</a>
+          </div>
+          <a class="btn pill" href="#kontak">
+            <svg class="i"><use href="#pl"/></svg>
+            Tambah Event
+          </a>
+        </div>
+      </section>
+
+      <div class="wrap home">
+
+        <div class="sec-h" id="konser">
+          <h2>Konser yang Akan Datang</h2>
+          <a href="#konser">
+            Lihat semua
+            <svg class="i"><use href="#ar"/></svg>
+          </a>
+
+</div>
+
+        <div class="cards">
+          <a class="card c1" href="#e1">
+            <div class="poster-sheila">
+              <img class="foto" src="sheila.jpg" style="object-position: 50% 55%" alt="Sheila On 7">
+              <span class="hrt">
+                <svg class="i"><use href="#h"/></svg>
+              </span>
+            </div>
+
+<div class="b">
+              <h3>
+                Sheila On 7
+                <span>Tunggu Aku di Jakarta</span>
+              </h3>
+              <div class="m">
+                <svg class="i"><use href="#d"/></svg>
+                14 Jun 2025
+              </div>
+              <div class="m">
+                <svg class="i"><use href="#p"/></svg>
+                Jakarta International Stadium
+              </div>
+              <div class="from">
+                Mulai dari
+                <b class="price">Rp150.000</b>
+              </div>
+            </div>
+          </a>
+          <a class="card c2" href="#e2">
+            <div class="poster-pamungkas">
+              <img class="foto" src="pamungkas.jpg" style="object-position: 50% 35%" alt="Pamungkas">
+              <span class="hrt">
+                <svg class="i"><use href="#h"/></svg>
+              </span>
+            </div>
+            <div class="b">
+              <h3>
+                Pamungkas
+                <span>Solipsism Tour</span>
+              </h3>
+              <div class="m">
+                <svg class="i"><use href="#d"/></svg>
+                21 Jun 2025
+              </div>
+              <div class="m">
+                <svg class="i"><use href="#p"/></svg>
+                Istora Senayan, Jakarta
+              </div>
+              <div class="from">
+                Mulai dari
+                <b class="price">Rp150.000</b>
+              </div>
+            </div>
+          </a>
+          <a class="card c3" href="#e3">
+            <div class="poster-niki">
+              <img class="foto" src="niki.webp" style="object-position: 50% 30%" alt="NIKI">
+              <span class="hrt">
+                <svg class="i"><use href="#h"/></svg>
+              </span>
+            </div>
+            <div class="b">
+              <h3>
+                NIKI
+                <span>Buzz World Tour</span>
+              </h3>
+              <div class="m">
+                <svg class="i"><use href="#d"/></svg>
+                28 Jun 2025
+              </div>
+              <div class="m">
+                <svg class="i"><use href="#p"/></svg>
+                ICE BSD, Tangerang
+              </div>
+              <div class="from">
+                Mulai dari
+                <b class="price">Rp150.000</b>
+              </div>
+            </div>
+          </a>
+          <a class="card c4" href="#e4">
+            <div class="poster-the1975">
+              <img class="foto" src="1975.jpg" style="object-position: 50% 30%" alt="The 1975">
+              <span class="hrt">
+                <svg class="i"><use href="#h"/></svg>
+              </span>
+            </div>
+            <div class="b">
+              <h3>
+                The 1975
+                <span>At Their Very Best</span>
+              </h3>
+              <div class="m">
+                <svg class="i"><use href="#d"/></svg>
+                05 Jul 2025
+              </div>
+              <div class="m">
+                <svg class="i"><use href="#p"/></svg>
+                Beach City International Stadium
+              </div>
+              <div class="from">
+                Mulai dari
+                <b class="price">Rp150.000</b>
+              </div>
+            </div>
+          </a>
+        </div>
 
         <div class="perks">
           <div class="perk">
