@@ -997,6 +997,7 @@ footer a:hover {
 }
 .soc {
   display: flex;
+  align-items: center;
   gap: 16px;
   margin-top: 20px;
   font-size: 17px;
